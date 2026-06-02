@@ -1,0 +1,69 @@
+version: "3.8"
+
+# ─── Gabster Atlas — serviços a adicionar ao docker-compose do VPS ────────────
+# Integrar em /docker/n8n/docker-compose.yml (ou incluir via merge/extends)
+
+services:
+
+  # ── Banco de dados ──────────────────────────────────────────────────────────
+  atlas-db:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: atlas_user
+      POSTGRES_PASSWORD: ${ATLAS_DB_PASSWORD}
+      POSTGRES_DB: gabster_atlas
+    volumes:
+      - atlas_db_data:/var/lib/postgresql/data
+    networks:
+      - atlas_internal
+    # Porta NÃO exposta ao host/internet — acesso apenas pela rede interna
+
+  # ── Cache ───────────────────────────────────────────────────────────────────
+  atlas-cache:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - atlas_cache_data:/data
+    networks:
+      - atlas_internal
+
+  # ── API Backend ─────────────────────────────────────────────────────────────
+  atlas-api:
+    build:
+      context: ./atlas/backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - atlas-db
+      - atlas-cache
+    environment:
+      DATABASE_URL: postgresql://atlas_user:${ATLAS_DB_PASSWORD}@atlas-db:5432/gabster_atlas
+      REDIS_URL: redis://atlas-cache:6379
+      JWT_SECRET: ${ATLAS_JWT_SECRET}
+      COOKIE_SECRET: ${ATLAS_COOKIE_SECRET}
+      CORS_ORIGIN: https://atlas.gabsterlab.cloud
+      PORT: "4000"
+      NODE_ENV: production
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
+      PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
+    networks:
+      - atlas_internal
+      - traefik_proxy        # rede pública já usada pelo Traefik no VPS
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.atlas-api.rule=Host(`atlas.gabsterlab.cloud`)"
+      - "traefik.http.routers.atlas-api.entrypoints=websecure"
+      - "traefik.http.routers.atlas-api.tls=true"
+      - "traefik.http.routers.atlas-api.tls.certresolver=mytlschallenge"
+      - "traefik.http.services.atlas-api.loadbalancer.server.port=4000"
+
+volumes:
+  atlas_db_data:
+  atlas_cache_data:
+
+networks:
+  atlas_internal:
+    driver: bridge
+  traefik_proxy:
+    external: true   # rede já declarada no compose principal do VPS

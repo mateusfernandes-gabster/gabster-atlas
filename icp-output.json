@@ -1,0 +1,441 @@
+{
+  "gerado_em": "2026-04-09T16:56:04.819Z",
+  "overview": {
+    "total": "302",
+    "marcenarias": "302",
+    "arquitetos": "0",
+    "industrias": "0",
+    "com_cnpj": "237",
+    "com_cnae": "196",
+    "com_uf": "190",
+    "com_municipio": "190"
+  },
+  "por_uf": [
+    {
+      "uf": "SP",
+      "n": "53"
+    },
+    {
+      "uf": "RS",
+      "n": "45"
+    },
+    {
+      "uf": "SC",
+      "n": "39"
+    },
+    {
+      "uf": "PR",
+      "n": "20"
+    },
+    {
+      "uf": "MG",
+      "n": "9"
+    },
+    {
+      "uf": "ES",
+      "n": "4"
+    },
+    {
+      "uf": "GO",
+      "n": "4"
+    },
+    {
+      "uf": "BA",
+      "n": "3"
+    },
+    {
+      "uf": "RJ",
+      "n": "3"
+    },
+    {
+      "uf": "PE",
+      "n": "2"
+    },
+    {
+      "uf": "SE",
+      "n": "2"
+    },
+    {
+      "uf": "MT",
+      "n": "1"
+    },
+    {
+      "uf": "CE",
+      "n": "1"
+    },
+    {
+      "uf": "DF",
+      "n": "1"
+    },
+    {
+      "uf": "MS",
+      "n": "1"
+    },
+    {
+      "uf": "AL",
+      "n": "1"
+    },
+    {
+      "uf": "RN",
+      "n": "1"
+    }
+  ],
+  "top_municipios": [
+    {
+      "municipio": "Sao paulo",
+      "uf": "SP",
+      "n": "11"
+    },
+    {
+      "municipio": "Camboriu",
+      "uf": "SC",
+      "n": "6"
+    },
+    {
+      "municipio": "Novo hamburgo",
+      "uf": "RS",
+      "n": "5"
+    },
+    {
+      "municipio": "Joinville",
+      "uf": "SC",
+      "n": "3"
+    },
+    {
+      "municipio": "Bento goncalves",
+      "uf": "RS",
+      "n": "3"
+    },
+    {
+      "municipio": "Palhoca",
+      "uf": "SC",
+      "n": "3"
+    },
+    {
+      "municipio": "Goiania",
+      "uf": "GO",
+      "n": "3"
+    },
+    {
+      "municipio": "Pinhais",
+      "uf": "PR",
+      "n": "3"
+    },
+    {
+      "municipio": "Cachoeirinha",
+      "uf": "RS",
+      "n": "3"
+    },
+    {
+      "municipio": "Presidente prudente",
+      "uf": "SP",
+      "n": "3"
+    },
+    {
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "n": "3"
+    },
+    {
+      "municipio": "Tijucas",
+      "uf": "SC",
+      "n": "3"
+    },
+    {
+      "municipio": "Blumenau",
+      "uf": "SC",
+      "n": "2"
+    },
+    {
+      "municipio": "Lajeado",
+      "uf": "RS",
+      "n": "2"
+    },
+    {
+      "municipio": "Para de minas",
+      "uf": "MG",
+      "n": "2"
+    },
+    {
+      "municipio": "Garibaldi",
+      "uf": "RS",
+      "n": "2"
+    },
+    {
+      "municipio": "Encantado",
+      "uf": "RS",
+      "n": "2"
+    },
+    {
+      "municipio": "Florianopolis",
+      "uf": "SC",
+      "n": "2"
+    },
+    {
+      "municipio": "Candido mota",
+      "uf": "SP",
+      "n": "2"
+    },
+    {
+      "municipio": "Campinas",
+      "uf": "SP",
+      "n": "2"
+    }
+  ],
+  "por_cnae": [
+    {
+      "cnae_principal_codigo": "3101200",
+      "n": "144"
+    },
+    {
+      "cnae_principal_codigo": "4754701",
+      "n": "34"
+    },
+    {
+      "cnae_principal_codigo": "3329501",
+      "n": "7"
+    },
+    {
+      "cnae_principal_codigo": "3102100",
+      "n": "3"
+    },
+    {
+      "cnae_principal_codigo": "3103900",
+      "n": "3"
+    },
+    {
+      "cnae_principal_codigo": "4744002",
+      "n": "2"
+    },
+    {
+      "cnae_principal_codigo": "7111100",
+      "n": "1"
+    },
+    {
+      "cnae_principal_codigo": "1629301",
+      "n": "1"
+    },
+    {
+      "cnae_principal_codigo": "1622699",
+      "n": "1"
+    }
+  ],
+  "scores_por_classificacao": [
+    {
+      "classificacao": "Sem score",
+      "n": "302",
+      "score_medio": null,
+      "estrutura_medio": null,
+      "digital_medio": null,
+      "rel_medio": null,
+      "potencial_medio": null
+    }
+  ],
+  "score_stats": {
+    "media": null,
+    "minimo": null,
+    "maximo": null,
+    "mediana": null,
+    "p75": null,
+    "p25": null
+  },
+  "segmento_x_uf": [
+    {
+      "segmento": "marcenaria",
+      "uf": "SP",
+      "n": "53"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "RS",
+      "n": "45"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "SC",
+      "n": "39"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "PR",
+      "n": "20"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "MG",
+      "n": "9"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "ES",
+      "n": "4"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "GO",
+      "n": "4"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "BA",
+      "n": "3"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "RJ",
+      "n": "3"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "PE",
+      "n": "2"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "SE",
+      "n": "2"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "MT",
+      "n": "1"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "CE",
+      "n": "1"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "DF",
+      "n": "1"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "MS",
+      "n": "1"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "AL",
+      "n": "1"
+    },
+    {
+      "segmento": "marcenaria",
+      "uf": "RN",
+      "n": "1"
+    }
+  ],
+  "digital": {
+    "com_pd": "302",
+    "com_ig": "0",
+    "ig_medio": null,
+    "ig_mediana": null,
+    "ig_acima_10k": "0",
+    "com_site": "0",
+    "com_arq": "0"
+  },
+  "top10": [
+    {
+      "razao_social": "FABRIM INDUSTRIA DE MOVEIS E DECORACOES LTDA",
+      "nome_fantasia": "MOVEIS FABRIM",
+      "municipio": "Joinville",
+      "uf": "SC",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "3101200",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "DIRSONEI DAROS SCHEFFER & CIA LTDA",
+      "nome_fantasia": "Dirsonei Daros Scheffer & Cia Ltda",
+      "municipio": "Tres cachoeiras",
+      "uf": "RS",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "3101200",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "MG STUDIO SOLUCOES EM MOVEIS SOB MEDIDA LTDA",
+      "nome_fantasia": "Mg Studio Solucoes Em Moveis Sob Medida Ltda",
+      "municipio": "Sorocaba",
+      "uf": "SP",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "4754701",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "HOLZ INDUSTRIA DE MOVEIS LTDA",
+      "nome_fantasia": "HOLZ",
+      "municipio": "Osasco",
+      "uf": "SP",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "3101200",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "LEFFA T.M - INDUSTRIA DE MOVEIS LTDA",
+      "nome_fantasia": "Leffa T. M - Industria De Moveis Ltda",
+      "municipio": "Tres cachoeiras",
+      "uf": "RS",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "3101200",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "TRACO COMERCIO FABRICACAO REFORMAS E MONTAGENS DE MOVEIS LTDA",
+      "nome_fantasia": "Traco Comercio Fabricacao Reformas E Montagens De Moveis Ltda",
+      "municipio": "Sao paulo",
+      "uf": "SP",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "3101200",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "RITTER MOVEIS E ESQUADRIAS LTDA",
+      "nome_fantasia": "RITTER MOVEIS",
+      "municipio": "Cachoeirinha",
+      "uf": "RS",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "3101200",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "CARRERA INDUSTRIA COMERCIO DE MOVEIS E PRESTACAO DE SERVICO LTDA",
+      "nome_fantasia": "Carrera Industria Comercio De Moveis E Prestação De Serviço Ltda",
+      "municipio": "Sao paulo",
+      "uf": "SP",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "3101200",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "AAS MODULADOS LTDA",
+      "nome_fantasia": "Aas Modulados Eireli",
+      "municipio": "Wenceslau braz",
+      "uf": "PR",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "4754701",
+      "score_geral": null,
+      "classificacao": null
+    },
+    {
+      "razao_social": "OMEGA VIRATTO MOVEIS ESTOFADOS LTDA",
+      "nome_fantasia": "OMEGA VIRATTO MOVEIS ESTOFADOS",
+      "municipio": "Bento goncalves",
+      "uf": "RS",
+      "segmento": "marcenaria",
+      "cnae_principal_codigo": "3101200",
+      "score_geral": null,
+      "classificacao": null
+    }
+  ],
+  "csv302_count": 302
+}
